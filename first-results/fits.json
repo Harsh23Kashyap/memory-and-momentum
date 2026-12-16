@@ -1,0 +1,2900 @@
+[
+  {
+    "participant": 1,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -108.76261657814287
+  },
+  {
+    "participant": 1,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -30.877523588814398,
+    "training_extension_ll": -28.383484009974875
+  },
+  {
+    "participant": 2,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -16.674456530268625,
+    "training_extension_ll": -13.266086079101559
+  },
+  {
+    "participant": 2,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.6,
+    "extension_epsilon": 0.2,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -100.34854660905948,
+    "training_extension_ll": -21.402689642854064
+  },
+  {
+    "participant": 3,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.2,
+    "extension_epsilon": 0.2,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -58.845591048074,
+    "training_extension_ll": -56.18865748226378
+  },
+  {
+    "participant": 3,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -30.181051017925626,
+    "training_extension_ll": -30.181051017925626
+  },
+  {
+    "participant": 4,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -23.491316828084212
+  },
+  {
+    "participant": 4,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.7,
+    "extension_epsilon": 0.6,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -99.60527389765345,
+    "training_extension_ll": -16.322316476980486
+  },
+  {
+    "participant": 5,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -107.43781298679151
+  },
+  {
+    "participant": 5,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.4,
+    "extension_epsilon": 0.4,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -82.45445317417573,
+    "training_extension_ll": -82.45445317417573
+  },
+  {
+    "participant": 6,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -16.70417964494289
+  },
+  {
+    "participant": 6,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -0.7138600836208145,
+    "training_extension_ll": -0.7138600836208145
+  },
+  {
+    "participant": 7,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.3,
+    "extension_epsilon": 0.2,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -73.89138512554725,
+    "training_extension_ll": -36.22112496246339
+  },
+  {
+    "participant": 7,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.8,
+    "extension_epsilon": 0.7,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -106.59005831719494,
+    "training_extension_ll": -46.839831535687296
+  },
+  {
+    "participant": 8,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -45.68085523853006
+  },
+  {
+    "participant": 8,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -23.491316828084212
+  },
+  {
+    "participant": 9,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.8,
+    "extension_epsilon": 0.7,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -105.51854603637943,
+    "training_extension_ll": -82.98909698215867
+  },
+  {
+    "participant": 9,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.6,
+    "extension_epsilon": 0.5,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -90.99938482716412,
+    "training_extension_ll": -79.39852377019766
+  },
+  {
+    "participant": 10,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.7,
+    "extension_epsilon": 0.6,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -101.68657817270307,
+    "training_extension_ll": -73.92072572974153
+  },
+  {
+    "participant": 10,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.2,
+    "extension_epsilon": 0.2,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -59.109508754369074,
+    "training_extension_ll": -55.18268231814002
+  },
+  {
+    "participant": 11,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -23.491316828084212
+  },
+  {
+    "participant": 11,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.7,
+    "extension_epsilon": 0.9,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -103.33216376220098,
+    "training_extension_ll": -26.76629752801094
+  },
+  {
+    "participant": 12,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.3,
+    "extension_epsilon": 0.3,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -70.55961007995523,
+    "training_extension_ll": -30.035552815906836
+  },
+  {
+    "participant": 12,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -40.255102807263874,
+    "training_extension_ll": -40.255102807263874
+  },
+  {
+    "participant": 13,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -14.815190943770984,
+    "training_extension_ll": -14.815190943770984
+  },
+  {
+    "participant": 13,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -2.0872621151758843,
+    "training_extension_ll": -0.20629444806876412
+  },
+  {
+    "participant": 14,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -26.57200209822883
+  },
+  {
+    "participant": 14,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -16.826907807733804
+  },
+  {
+    "participant": 15,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.4,
+    "extension_epsilon": 0.4,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -87.96636280411283,
+    "training_extension_ll": -87.96636280411283
+  },
+  {
+    "participant": 15,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.9,
+    "extension_epsilon": 0.9,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -107.43404478605375,
+    "training_extension_ll": -107.43404478605375
+  },
+  {
+    "participant": 16,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -108.76261657814287
+  },
+  {
+    "participant": 16,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.8,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -106.27102742332801,
+    "training_extension_ll": -106.27102742332801
+  },
+  {
+    "participant": 17,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.3,
+    "extension_epsilon": 0.3,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -70.24507970872953,
+    "training_extension_ll": -70.24507970872953
+  },
+  {
+    "participant": 17,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.4,
+    "extension_epsilon": 0.4,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -85.0776390490943,
+    "training_extension_ll": -81.92799321793989
+  },
+  {
+    "participant": 18,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -16.696690065595874
+  },
+  {
+    "participant": 18,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -30.15572584843462
+  },
+  {
+    "participant": 19,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.7,
+    "extension_epsilon": 0.7,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -102.06036462019435,
+    "training_extension_ll": -97.78521978911459
+  },
+  {
+    "participant": 19,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.3,
+    "extension_epsilon": 0.3,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -68.90558045368165,
+    "training_extension_ll": -61.036141810607454
+  },
+  {
+    "participant": 20,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.6,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -92.18543508095085,
+    "training_extension_ll": -63.04462586050185
+  },
+  {
+    "participant": 20,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -16.826907807733804
+  },
+  {
+    "participant": 21,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -38.14058405425328,
+    "training_extension_ll": -35.352429206098684
+  },
+  {
+    "participant": 21,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -21.16699021491794,
+    "training_extension_ll": -21.14503361173681
+  },
+  {
+    "participant": 22,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -24.28029984552946,
+    "training_extension_ll": -23.706967698560668
+  },
+  {
+    "participant": 22,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.2,
+    "extension_epsilon": 0.2,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -52.982733917619626,
+    "training_extension_ll": -52.982733917619626
+  },
+  {
+    "participant": 23,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.7,
+    "extension_epsilon": 0.5,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -102.11521469379882,
+    "training_extension_ll": -35.009388124099374
+  },
+  {
+    "participant": 23,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.3,
+    "extension_epsilon": 0.2,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -70.90066459009893,
+    "training_extension_ll": -17.534247738622888
+  },
+  {
+    "participant": 24,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -40.152339378960235
+  },
+  {
+    "participant": 24,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -40.152339378960235
+  },
+  {
+    "participant": 25,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -30.15572584843462
+  },
+  {
+    "participant": 25,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -3.031580901541333,
+    "training_extension_ll": -2.1383483283947746
+  },
+  {
+    "participant": 26,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -76.18469909182544
+  },
+  {
+    "participant": 26,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -29.041274993936405,
+    "training_extension_ll": -19.648533734713567
+  },
+  {
+    "participant": 27,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -61.798950889488374
+  },
+  {
+    "participant": 27,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.9,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -50.245426973783005
+  },
+  {
+    "participant": 28,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.9,
+    "extension_epsilon": 0.9,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -108.70114509941592,
+    "training_extension_ll": -108.70114509941592
+  },
+  {
+    "participant": 28,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.9,
+    "extension_epsilon": 0.9,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -107.48379640855404,
+    "training_extension_ll": -36.810871297502864
+  },
+  {
+    "participant": 29,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.3,
+    "extension_epsilon": 0.3,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -69.1937504772938,
+    "training_extension_ll": -53.59123528121115
+  },
+  {
+    "participant": 29,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.3,
+    "extension_epsilon": 0.3,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -62.5819990725714,
+    "training_extension_ll": -62.5819990725714
+  },
+  {
+    "participant": 30,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -10.162498787383395
+  },
+  {
+    "participant": 30,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.4,
+    "extension_epsilon": 0.4,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -80.14303257699444,
+    "training_extension_ll": -73.73164930738157
+  },
+  {
+    "participant": 31,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -108.76261657814287
+  },
+  {
+    "participant": 31,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -108.76261657814287
+  },
+  {
+    "participant": 32,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.5,
+    "extension_epsilon": 0.5,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -87.69103874381906,
+    "training_extension_ll": -80.16889577948857
+  },
+  {
+    "participant": 32,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.9,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -26.76256844530676
+  },
+  {
+    "participant": 33,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -45.27131983555579
+  },
+  {
+    "participant": 33,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.9,
+    "extension_epsilon": 0.7,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.01205962039121,
+    "training_extension_ll": -23.30638025824401
+  },
+  {
+    "participant": 34,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -16.826907807733804
+  },
+  {
+    "participant": 34,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -38.92117605441276,
+    "training_extension_ll": -33.55791137121671
+  },
+  {
+    "participant": 35,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -43.39361497268893,
+    "training_extension_ll": -32.314244620482754
+  },
+  {
+    "participant": 35,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -13.4947032975586
+  },
+  {
+    "participant": 36,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.9,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -107.86185765162456,
+    "training_extension_ll": -98.98250521863616
+  },
+  {
+    "participant": 36,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.8,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -104.7541732838597,
+    "training_extension_ll": -104.7541732838597
+  },
+  {
+    "participant": 37,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.2,
+    "extension_epsilon": 0.2,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -43.05886329301637,
+    "training_extension_ll": -40.266271881392896
+  },
+  {
+    "participant": 37,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.2,
+    "extension_epsilon": 0.2,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -51.97022394611431,
+    "training_extension_ll": -51.97022394611431
+  },
+  {
+    "participant": 38,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -16.826907807733804
+  },
+  {
+    "participant": 38,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -27.23375961859329,
+    "training_extension_ll": -8.879871550472117
+  },
+  {
+    "participant": 39,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -50.01571042564204
+  },
+  {
+    "participant": 39,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.3,
+    "extension_epsilon": 0.3,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -69.48080346506009,
+    "training_extension_ll": -37.58347073389259
+  },
+  {
+    "participant": 40,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -47.9834403315241
+  },
+  {
+    "participant": 40,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.6,
+    "extension_epsilon": 0.5,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -98.8289357904626,
+    "training_extension_ll": -74.5805747626578
+  },
+  {
+    "participant": 41,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -22.652304385950607,
+    "training_extension_ll": -17.890264256268356
+  },
+  {
+    "participant": 41,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -0.6622098269288685,
+    "training_extension_ll": -0.066022009782673
+  },
+  {
+    "participant": 42,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.5,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -29.481432190803837
+  },
+  {
+    "participant": 42,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.9,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -36.68481524812554
+  },
+  {
+    "participant": 43,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -45.23291503463885,
+    "training_extension_ll": -30.888308766064146
+  },
+  {
+    "participant": 43,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.2,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -46.28241443040603,
+    "training_extension_ll": -17.816330746113476
+  },
+  {
+    "participant": 44,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.8,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -106.73755597211348,
+    "training_extension_ll": -98.9475764405746
+  },
+  {
+    "participant": 44,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.9,
+    "extension_epsilon": 0.9,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -108.05339728001267,
+    "training_extension_ll": -108.05339728001267
+  },
+  {
+    "participant": 45,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.3,
+    "extension_epsilon": 0.3,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -72.72032681229334,
+    "training_extension_ll": -72.72032681229334
+  },
+  {
+    "participant": 45,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -88.66134834190444
+  },
+  {
+    "participant": 46,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.2,
+    "extension_epsilon": 0.2,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -56.52943974691673,
+    "training_extension_ll": -56.52943974691673
+  },
+  {
+    "participant": 46,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.5,
+    "extension_epsilon": 0.5,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -87.79121641642881,
+    "training_extension_ll": -87.79121641642881
+  },
+  {
+    "participant": 47,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.2,
+    "extension_epsilon": 0.2,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -57.92472854680844,
+    "training_extension_ll": -57.92472854680844
+  },
+  {
+    "participant": 47,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.5,
+    "extension_epsilon": 0.5,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -86.25903620498607,
+    "training_extension_ll": -86.25903620498607
+  },
+  {
+    "participant": 48,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.5,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -16.153740851195
+  },
+  {
+    "participant": 48,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -64.10153598248242
+  },
+  {
+    "participant": 49,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.6,
+    "extension_epsilon": 0.6,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -92.7726132485703,
+    "training_extension_ll": -92.7726132485703
+  },
+  {
+    "participant": 49,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.2,
+    "extension_epsilon": 0.2,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -55.68444201560168,
+    "training_extension_ll": -55.68444201560168
+  },
+  {
+    "participant": 50,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -35.10777202817887,
+    "training_extension_ll": -10.859892129734739
+  },
+  {
+    "participant": 50,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.5,
+    "extension_epsilon": 0.3,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -95.07186435182047,
+    "training_extension_ll": -27.676893062128872
+  },
+  {
+    "participant": 51,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -23.674285757514802,
+    "training_extension_ll": -9.930502310195388
+  },
+  {
+    "participant": 51,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -10.987273959160369,
+    "training_extension_ll": -9.200310109684208
+  },
+  {
+    "participant": 52,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -8.758898378160092,
+    "training_extension_ll": -6.994547221005135
+  },
+  {
+    "participant": 52,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -5.503646372759134,
+    "training_extension_ll": -0.5334765566345088
+  },
+  {
+    "participant": 53,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.8,
+    "extension_epsilon": 0.7,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -106.94311625281546,
+    "training_extension_ll": -69.30770241907442
+  },
+  {
+    "participant": 53,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -47.542846818738326
+  },
+  {
+    "participant": 54,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -20.021101184118425
+  },
+  {
+    "participant": 54,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -23.491316828084212
+  },
+  {
+    "participant": 55,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -52.13065151414079
+  },
+  {
+    "participant": 55,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.9,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -47.85856879062533
+  },
+  {
+    "participant": 56,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.6,
+    "extension_epsilon": 0.5,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -94.30767344514274,
+    "training_extension_ll": -89.83162724049964
+  },
+  {
+    "participant": 56,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.2,
+    "extension_epsilon": 0.2,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -58.111129750706574,
+    "training_extension_ll": -58.111129750706574
+  },
+  {
+    "participant": 57,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.2,
+    "extension_epsilon": 0.2,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -45.938748387704194,
+    "training_extension_ll": -34.53883968359735
+  },
+  {
+    "participant": 57,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.5,
+    "extension_epsilon": 0.6,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -86.61052080127092,
+    "training_extension_ll": -19.682859387196405
+  },
+  {
+    "participant": 58,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.5,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -42.3326000100203
+  },
+  {
+    "participant": 58,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.3,
+    "extension_epsilon": 0.4,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -70.39944965210344,
+    "training_extension_ll": -36.300451688388016
+  },
+  {
+    "participant": 59,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.7,
+    "extension_epsilon": 0.6,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -101.38578719201601,
+    "training_extension_ll": -66.13167259452969
+  },
+  {
+    "participant": 59,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.3,
+    "extension_epsilon": 0.3,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -72.74517380636678,
+    "training_extension_ll": -57.63908249850107
+  },
+  {
+    "participant": 60,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -52.219690459018295
+  },
+  {
+    "participant": 60,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -12.231461372439965,
+    "training_extension_ll": -12.231461372439965
+  },
+  {
+    "participant": 61,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.5,
+    "extension_epsilon": 0.6,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -95.45890717888078,
+    "training_extension_ll": -16.623692391471277
+  },
+  {
+    "participant": 61,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -2.229740109206605,
+    "training_extension_ll": -1.8032956015040784
+  },
+  {
+    "participant": 62,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.2,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -57.76095913629601,
+    "training_extension_ll": -46.75417189396692
+  },
+  {
+    "participant": 62,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.2,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -60.342033155753946,
+    "training_extension_ll": -53.949660246667186
+  },
+  {
+    "participant": 63,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.3,
+    "extension_epsilon": 0.3,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -73.12183712802191,
+    "training_extension_ll": -55.73950603297776
+  },
+  {
+    "participant": 63,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -12.555480605983231,
+    "training_extension_ll": -12.555480605983231
+  },
+  {
+    "participant": 64,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -88.66134834190444
+  },
+  {
+    "participant": 64,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -32.24853743251241,
+    "training_extension_ll": -24.00012349619328
+  },
+  {
+    "participant": 65,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.6,
+    "extension_epsilon": 0.4,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -99.10847319500535,
+    "training_extension_ll": -38.212628477716166
+  },
+  {
+    "participant": 65,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.2,
+    "extension_epsilon": 0.2,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -63.699558709484,
+    "training_extension_ll": -44.96432998992412
+  },
+  {
+    "participant": 66,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -54.89119561050624
+  },
+  {
+    "participant": 66,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -71.00929126146455
+  },
+  {
+    "participant": 67,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -14.109618539795308,
+    "training_extension_ll": -7.642856194287248
+  },
+  {
+    "participant": 67,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -6.359303313434273,
+    "training_extension_ll": -6.359303313434273
+  },
+  {
+    "participant": 68,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.9,
+    "extension_epsilon": 0.7,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.44072530858148,
+    "training_extension_ll": -32.89720785772365
+  },
+  {
+    "participant": 68,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.9,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -108.10122110600943,
+    "training_extension_ll": -82.81811114137555
+  },
+  {
+    "participant": 69,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.5,
+    "extension_epsilon": 0.4,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -84.66232890440648,
+    "training_extension_ll": -62.790771203505365
+  },
+  {
+    "participant": 69,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.3,
+    "extension_epsilon": 0.3,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -62.606567138268005,
+    "training_extension_ll": -44.87426051231858
+  },
+  {
+    "participant": 70,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.7,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -19.851313228965275
+  },
+  {
+    "participant": 70,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -45.68085523853006
+  },
+  {
+    "participant": 71,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.8,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -104.42931903756677,
+    "training_extension_ll": -92.14832690176209
+  },
+  {
+    "participant": 71,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.5,
+    "extension_epsilon": 0.6,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -91.7328249839372,
+    "training_extension_ll": -90.5584525657091
+  },
+  {
+    "participant": 72,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -16.826907807733804
+  },
+  {
+    "participant": 72,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.7,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -36.45467095162913
+  },
+  {
+    "participant": 73,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.7,
+    "extension_epsilon": 0.7,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -100.36161127947193,
+    "training_extension_ll": -83.66092062075575
+  },
+  {
+    "participant": 73,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.5,
+    "extension_epsilon": 0.4,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -88.38920455720964,
+    "training_extension_ll": -63.58649459848863
+  },
+  {
+    "participant": 74,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.4,
+    "extension_epsilon": 0.4,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -75.74267576450026,
+    "training_extension_ll": -24.686023777564934
+  },
+  {
+    "participant": 74,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.2,
+    "extension_epsilon": 0.3,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -53.76471791888178,
+    "training_extension_ll": -17.100855851656497
+  },
+  {
+    "participant": 75,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.7,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -16.637592063428354
+  },
+  {
+    "participant": 75,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.4,
+    "extension_epsilon": 0.2,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -83.34745078504776,
+    "training_extension_ll": -8.671014434462954
+  },
+  {
+    "participant": 76,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.4,
+    "extension_epsilon": 0.4,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -84.16361017620336,
+    "training_extension_ll": -76.16955588502603
+  },
+  {
+    "participant": 76,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.8,
+    "extension_epsilon": 0.6,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -104.13501024354257,
+    "training_extension_ll": -59.12005800679579
+  },
+  {
+    "participant": 77,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.7,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -90.39347855295071
+  },
+  {
+    "participant": 77,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -12.417958948770389,
+    "training_extension_ll": -8.215383836742477
+  },
+  {
+    "participant": 78,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -108.13096016735146
+  },
+  {
+    "participant": 78,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.9,
+    "extension_epsilon": 0.9,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -108.69758464723948,
+    "training_extension_ll": -107.73695524145336
+  },
+  {
+    "participant": 79,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -108.76261657814287
+  },
+  {
+    "participant": 79,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -108.76261657814287
+  },
+  {
+    "participant": 80,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -43.37827014553601
+  },
+  {
+    "participant": 80,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.5,
+    "extension_epsilon": 0.5,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -88.35953385633866,
+    "training_extension_ll": -70.49114442304149
+  },
+  {
+    "participant": 81,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -80.3435821751851
+  },
+  {
+    "participant": 81,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -16.826907807733804
+  },
+  {
+    "participant": 82,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -42.48565164822784,
+    "training_extension_ll": -15.885859335378035
+  },
+  {
+    "participant": 82,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -43.770376326827794,
+    "training_extension_ll": -21.371078323327097
+  },
+  {
+    "participant": 83,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.7,
+    "extension_epsilon": 0.6,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -102.6251344272747,
+    "training_extension_ll": -16.51629111797455
+  },
+  {
+    "participant": 83,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -8.333542902314532,
+    "training_extension_ll": -7.413761161662114
+  },
+  {
+    "participant": 84,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.9,
+    "extension_epsilon": 0.5,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -107.35423949113844,
+    "training_extension_ll": -46.03752510670437
+  },
+  {
+    "participant": 84,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -6.421612777047722,
+    "training_extension_ll": -6.421612777047722
+  },
+  {
+    "participant": 85,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -26.823521338259415
+  },
+  {
+    "participant": 85,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -45.68085523853006
+  },
+  {
+    "participant": 86,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.8,
+    "extension_epsilon": 0.7,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -104.85351751874452,
+    "training_extension_ll": -53.1359429349716
+  },
+  {
+    "participant": 86,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.5,
+    "extension_epsilon": 0.4,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -86.56077155188959,
+    "training_extension_ll": -77.57790366143114
+  },
+  {
+    "participant": 87,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.9,
+    "extension_epsilon": 0.9,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -108.09365008716325,
+    "training_extension_ll": -97.36707487134782
+  },
+  {
+    "participant": 87,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -12.056396799939677,
+    "training_extension_ll": -8.107119735883572
+  },
+  {
+    "participant": 88,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -108.13096016735146
+  },
+  {
+    "participant": 88,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.9,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -72.93558428924067
+  },
+  {
+    "participant": 89,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -10.162498787383395
+  },
+  {
+    "participant": 89,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -10.162498787383395
+  },
+  {
+    "participant": 90,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.3,
+    "extension_epsilon": 0.3,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -70.08104263761025,
+    "training_extension_ll": -54.141194168544324
+  },
+  {
+    "participant": 90,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.9,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -107.79394055414522,
+    "training_extension_ll": -79.19347059665367
+  },
+  {
+    "participant": 91,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -45.38229603444346
+  },
+  {
+    "participant": 91,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.3,
+    "extension_epsilon": 0.4,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -69.72933509576556,
+    "training_extension_ll": -31.569385658978906
+  },
+  {
+    "participant": 92,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.7,
+    "extension_epsilon": 0.5,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -101.90002070518848,
+    "training_extension_ll": -39.55343310535553
+  },
+  {
+    "participant": 92,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -27.02343000717422,
+    "training_extension_ll": -13.55032650427409
+  },
+  {
+    "participant": 93,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.7,
+    "extension_epsilon": 0.9,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -102.21593873138407,
+    "training_extension_ll": -36.69779765631783
+  },
+  {
+    "participant": 93,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.9,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -45.599475846356924
+  },
+  {
+    "participant": 94,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.4,
+    "extension_epsilon": 0.5,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -82.488740454766,
+    "training_extension_ll": -48.50955004329683
+  },
+  {
+    "participant": 94,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.7,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -39.623400133600306
+  },
+  {
+    "participant": 95,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.6,
+    "extension_epsilon": 0.4,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -98.07186508974954,
+    "training_extension_ll": -34.71705884539855
+  },
+  {
+    "participant": 95,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.4,
+    "extension_epsilon": 0.3,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -82.75487804772051,
+    "training_extension_ll": -34.28247316071127
+  },
+  {
+    "participant": 96,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -20.083182461157847
+  },
+  {
+    "participant": 96,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.9,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -20.128292883849635
+  },
+  {
+    "participant": 97,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.8,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -105.2721710459465,
+    "training_extension_ll": -39.86305464508229
+  },
+  {
+    "participant": 97,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.5,
+    "extension_epsilon": 0.5,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -86.7535289250313,
+    "training_extension_ll": -22.44276252571283
+  },
+  {
+    "participant": 98,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -33.03526810313142,
+    "training_extension_ll": -33.03526810313142
+  },
+  {
+    "participant": 98,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -23.800133267511562,
+    "training_extension_ll": -23.800133267511562
+  },
+  {
+    "participant": 99,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -108.76261657814287
+  },
+  {
+    "participant": 99,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -101.19948836175202
+  },
+  {
+    "participant": 100,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -43.28034951921784
+  },
+  {
+    "participant": 100,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.3,
+    "extension_epsilon": 0.4,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -71.98660466203414,
+    "training_extension_ll": -58.74150122537124
+  },
+  {
+    "participant": 101,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -16.826907807733804
+  },
+  {
+    "participant": 101,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.7,
+    "extension_epsilon": 0.7,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -99.65370282766727,
+    "training_extension_ll": -42.241471164937046
+  },
+  {
+    "participant": 102,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -57.19378070350028
+  },
+  {
+    "participant": 102,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.8,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -106.24428601684059,
+    "training_extension_ll": -29.80746607520671
+  },
+  {
+    "participant": 103,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -9.145393874134502,
+    "training_extension_ll": -7.766886248859983
+  },
+  {
+    "participant": 103,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -5.478311861572813,
+    "training_extension_ll": -5.478311861572813
+  },
+  {
+    "participant": 104,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.8,
+    "extension_epsilon": 0.6,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -106.73313995777474,
+    "training_extension_ll": -41.51603445782472
+  },
+  {
+    "participant": 104,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.3,
+    "extension_epsilon": 0.4,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -63.10153649404827,
+    "training_extension_ll": -39.835723046135435
+  },
+  {
+    "participant": 105,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.9,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -107.75320220136435,
+    "training_extension_ll": -76.34028571721862
+  },
+  {
+    "participant": 105,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -1.0969734352619511,
+    "training_extension_ll": -0.10899259641587741
+  },
+  {
+    "participant": 106,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.6,
+    "extension_epsilon": 0.6,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -99.09518794943746,
+    "training_extension_ll": -99.09518794943746
+  },
+  {
+    "participant": 106,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -108.76261657814287
+  },
+  {
+    "participant": 107,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.5,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -92.25170370663251,
+    "training_extension_ll": -11.318608615387733
+  },
+  {
+    "participant": 107,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -6.926618204967376,
+    "training_extension_ll": -6.010289219496643
+  },
+  {
+    "participant": 108,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -9.617917871299513,
+    "training_extension_ll": -9.617917871299513
+  },
+  {
+    "participant": 108,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -2.0057096464681337,
+    "training_extension_ll": -1.6928973433491847
+  },
+  {
+    "participant": 109,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.5,
+    "extension_epsilon": 0.6,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -91.14255559927362,
+    "training_extension_ll": -78.7749247404742
+  },
+  {
+    "participant": 109,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.9,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -107.41051739023939,
+    "training_extension_ll": -95.47889571705198
+  },
+  {
+    "participant": 110,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.7,
+    "extension_epsilon": 0.7,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -103.85143035531821,
+    "training_extension_ll": -103.85143035531821
+  },
+  {
+    "participant": 110,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.6,
+    "extension_epsilon": 0.6,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -94.51622829955747,
+    "training_extension_ll": -94.51622829955747
+  },
+  {
+    "participant": 111,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -32.934219797058695,
+    "training_extension_ll": -32.84428096670906
+  },
+  {
+    "participant": 111,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -3.533460621173856,
+    "training_extension_ll": -0.34581801604329343
+  },
+  {
+    "participant": 112,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.7,
+    "extension_epsilon": 0.6,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -101.97072608857282,
+    "training_extension_ll": -69.83231056912814
+  },
+  {
+    "participant": 112,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.5,
+    "extension_epsilon": 0.5,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -88.23703063214019,
+    "training_extension_ll": -67.47553782819344
+  },
+  {
+    "participant": 113,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.9,
+    "extension_epsilon": 0.6,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -107.59790114917043,
+    "training_extension_ll": -62.12976276060226
+  },
+  {
+    "participant": 113,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.9,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -108.03524303557812,
+    "training_extension_ll": -81.77574013669407
+  },
+  {
+    "participant": 114,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -95.5928201475039
+  },
+  {
+    "participant": 114,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.9,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -91.15619234698507
+  },
+  {
+    "participant": 115,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.7,
+    "extension_epsilon": 0.7,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -101.3236613548694,
+    "training_extension_ll": -101.3236613548694
+  },
+  {
+    "participant": 115,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.6,
+    "extension_epsilon": 0.6,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -95.18544322222264,
+    "training_extension_ll": -82.95281243525929
+  },
+  {
+    "participant": 116,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.7,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -39.44444925830176
+  },
+  {
+    "participant": 116,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -31.64209521368259,
+    "training_extension_ll": -20.525993180080516
+  },
+  {
+    "participant": 117,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -48.080123506165805,
+    "training_extension_ll": -28.15347890327657
+  },
+  {
+    "participant": 117,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -20.73244963225643,
+    "training_extension_ll": -20.73244963225643
+  },
+  {
+    "participant": 118,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.2,
+    "extension_epsilon": 0.2,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -43.60262800203392,
+    "training_extension_ll": -21.98005218784281
+  },
+  {
+    "participant": 118,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.2,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -49.71663427441097,
+    "training_extension_ll": -23.468337359758223
+  },
+  {
+    "participant": 119,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.5,
+    "extension_epsilon": 0.5,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -90.55123417898449,
+    "training_extension_ll": -83.09801149092695
+  },
+  {
+    "participant": 119,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -103.27892990343184
+  },
+  {
+    "participant": 120,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.9,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.52018185341383,
+    "training_extension_ll": -72.59065035276952
+  },
+  {
+    "participant": 120,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -45.68085523853006
+  },
+  {
+    "participant": 121,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -23.491316828084212
+  },
+  {
+    "participant": 121,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.9,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -64.06969259738953
+  },
+  {
+    "participant": 122,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.2,
+    "extension_epsilon": 0.2,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -68.77805250730869,
+    "training_extension_ll": -64.9304923355923
+  },
+  {
+    "participant": 122,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -10.162498787383395
+  },
+  {
+    "participant": 123,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.9,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -68.32816897392253
+  },
+  {
+    "participant": 123,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.3,
+    "extension_epsilon": 0.3,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -70.17342566379747,
+    "training_extension_ll": -31.33857600765101
+  },
+  {
+    "participant": 124,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.3,
+    "extension_epsilon": 0.3,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -63.71600479899033,
+    "training_extension_ll": -49.91368886618895
+  },
+  {
+    "participant": 124,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.4,
+    "extension_epsilon": 0.4,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -75.48138306764379,
+    "training_extension_ll": -73.60291722696502
+  },
+  {
+    "participant": 125,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -68.70670616847052
+  },
+  {
+    "participant": 125,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -2.030942752166992,
+    "training_extension_ll": -1.7054920209776214
+  },
+  {
+    "participant": 126,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -23.491316828084212
+  },
+  {
+    "participant": 126,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -20.15911231790901
+  },
+  {
+    "participant": 127,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -13.4947032975586
+  },
+  {
+    "participant": 127,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -20.15911231790901
+  },
+  {
+    "participant": 128,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.3,
+    "extension_epsilon": 0.2,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -76.39431948225415,
+    "training_extension_ll": -64.98544468247181
+  },
+  {
+    "participant": 128,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.3,
+    "extension_epsilon": 0.3,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -73.04967149408765,
+    "training_extension_ll": -51.76613963609585
+  },
+  {
+    "participant": 129,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -16.826907807733804
+  },
+  {
+    "participant": 129,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.8,
+    "extension_epsilon": 0.7,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -105.86707875910282,
+    "training_extension_ll": -80.60153322334214
+  },
+  {
+    "participant": 130,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.8,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -106.56335616070626,
+    "training_extension_ll": -94.85931151226897
+  },
+  {
+    "participant": 130,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -103.97207708399179
+  },
+  {
+    "participant": 131,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -16.826907807733804,
+    "training_extension_ll": -13.560072443788995
+  },
+  {
+    "participant": 131,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -20.091710144299533,
+    "training_extension_ll": -20.091710144299533
+  },
+  {
+    "participant": 132,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -10.162498787383395
+  },
+  {
+    "participant": 132,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.9,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -30.09275175845766
+  },
+  {
+    "participant": 133,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.5,
+    "extension_epsilon": 0.5,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -88.38280471261436,
+    "training_extension_ll": -77.78521522529776
+  },
+  {
+    "participant": 133,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -5.062937047327006,
+    "training_extension_ll": -5.062937047327006
+  },
+  {
+    "participant": 134,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.7,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -32.9309139745619
+  },
+  {
+    "participant": 134,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -41.34312386199831,
+    "training_extension_ll": -15.88895440995064
+  },
+  {
+    "participant": 135,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.9,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -108.68474723851095,
+    "training_extension_ll": -77.57099345294532
+  },
+  {
+    "participant": 135,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.3,
+    "extension_epsilon": 0.4,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -67.842955414035,
+    "training_extension_ll": -64.69174206473076
+  },
+  {
+    "participant": 136,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.7,
+    "extension_epsilon": 0.7,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -103.12495155388685,
+    "training_extension_ll": -63.19689787684876
+  },
+  {
+    "participant": 136,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.3,
+    "extension_epsilon": 0.3,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -59.52115933034382,
+    "training_extension_ll": -53.00754972847282
+  },
+  {
+    "participant": 137,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -41.250200348937014,
+    "training_extension_ll": -9.207909998189216
+  },
+  {
+    "participant": 137,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -0.6622098269288685,
+    "training_extension_ll": -0.6622098269288685
+  },
+  {
+    "participant": 138,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.7,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -103.3395525377548,
+    "training_extension_ll": -63.6382981448769
+  },
+  {
+    "participant": 138,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.5,
+    "extension_epsilon": 0.5,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -87.0862654595467,
+    "training_extension_ll": -85.89242779592004
+  },
+  {
+    "participant": 139,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -10.162498787383395
+  },
+  {
+    "participant": 139,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -37.27788548297734,
+    "training_extension_ll": -35.73496797070177
+  },
+  {
+    "participant": 140,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.7,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -102.10830352110685,
+    "training_extension_ll": -88.88239925799144
+  },
+  {
+    "participant": 140,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.4,
+    "extension_epsilon": 0.4,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -86.90528595155303,
+    "training_extension_ll": -76.02474520275584
+  },
+  {
+    "participant": 141,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.8,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -105.44865917808424,
+    "training_extension_ll": -80.82867226299051
+  },
+  {
+    "participant": 141,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.6,
+    "extension_epsilon": 0.6,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -97.06805903019203,
+    "training_extension_ll": -89.75885440932166
+  },
+  {
+    "participant": 142,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -11.514881884308993,
+    "training_extension_ll": -8.942799538727428
+  },
+  {
+    "participant": 142,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -9.35111924021799,
+    "training_extension_ll": -8.549863452664452
+  },
+  {
+    "participant": 143,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.7,
+    "extension_epsilon": 0.3,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -103.44358754350051,
+    "training_extension_ll": -39.97998745373104
+  },
+  {
+    "participant": 143,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.2,
+    "extension_epsilon": 0.2,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -59.900570699753466,
+    "training_extension_ll": -59.900570699753466
+  },
+  {
+    "participant": 144,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.3,
+    "extension_epsilon": 0.3,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -76.83895295950727,
+    "training_extension_ll": -70.86945983774146
+  },
+  {
+    "participant": 144,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -49.69840098872904,
+    "training_extension_ll": -35.40404283100309
+  },
+  {
+    "participant": 145,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.8,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -104.06929648170302,
+    "training_extension_ll": -101.44342886438459
+  },
+  {
+    "participant": 145,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -26.30623555271342,
+    "training_extension_ll": -22.000974039131858
+  },
+  {
+    "participant": 146,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.6,
+    "extension_epsilon": 0.5,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -99.41695106457456,
+    "training_extension_ll": -87.43450673729414
+  },
+  {
+    "participant": 146,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -25.744936932163785,
+    "training_extension_ll": -23.25000386416696
+  },
+  {
+    "participant": 147,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.8,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -105.81472332026625,
+    "training_extension_ll": -29.83167177768364
+  },
+  {
+    "participant": 147,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -33.11523992614344
+  },
+  {
+    "participant": 148,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.5,
+    "extension_epsilon": 0.6,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -91.5424808094204,
+    "training_extension_ll": -90.66773833449994
+  },
+  {
+    "participant": 148,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.9,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -83.11144362985092
+  },
+  {
+    "participant": 149,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -52.588610517512194
+  },
+  {
+    "participant": 149,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.9,
+    "extension_epsilon": 0.8,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -107.38695602941593,
+    "training_extension_ll": -43.15036884431866
+  },
+  {
+    "participant": 150,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -10.162498787383395
+  },
+  {
+    "participant": 150,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -23.491316828084212
+  },
+  {
+    "participant": 151,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.4,
+    "extension_epsilon": 0.5,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -85.08416510792733,
+    "training_extension_ll": -47.20334614604632
+  },
+  {
+    "participant": 151,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.8,
+    "extension_epsilon": 0.7,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -104.01320152256635,
+    "training_extension_ll": -55.486106236415644
+  },
+  {
+    "participant": 152,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -12.53699582860298,
+    "training_extension_ll": -12.53699582860298
+  },
+  {
+    "participant": 152,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -9.91323383867554,
+    "training_extension_ll": -9.197427989278232
+  },
+  {
+    "participant": 153,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -44.470783616050504,
+    "training_extension_ll": -40.18261220113758
+  },
+  {
+    "participant": 153,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.2,
+    "extension_epsilon": 0.2,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -49.801120831364635,
+    "training_extension_ll": -49.801120831364635
+  },
+  {
+    "participant": 154,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.2,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -54.273007139663626,
+    "training_extension_ll": -24.00326038904014
+  },
+  {
+    "participant": 154,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -57.19378070350028
+  },
+  {
+    "participant": 155,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.9,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -26.773766186137077
+  },
+  {
+    "participant": 155,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -45.087610648049974,
+    "training_extension_ll": -45.087610648049974
+  },
+  {
+    "participant": 156,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -23.491316828084212
+  },
+  {
+    "participant": 156,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -59.49636579649433
+  },
+  {
+    "participant": 157,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 0.7,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -19.863835321334825
+  },
+  {
+    "participant": 157,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.01,
+    "extension_epsilon": 0.01,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -0.6622098269288685,
+    "training_extension_ll": -0.066022009782673
+  },
+  {
+    "participant": 158,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -52.588610517512194
+  },
+  {
+    "participant": 158,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.9,
+    "extension_epsilon": 0.7,
+    "extension_rho": 0.75,
+    "training_baseline_ll": -107.22622074348382,
+    "training_extension_ll": -69.34430067257159
+  },
+  {
+    "participant": 159,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.6,
+    "extension_epsilon": 0.6,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -95.37649926265196,
+    "training_extension_ll": -95.37649926265196
+  },
+  {
+    "participant": 159,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -37.03858470115258,
+    "training_extension_ll": -37.03858470115258
+  },
+  {
+    "participant": 160,
+    "test_tax": "0.4",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.0,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -108.76261657814287
+  },
+  {
+    "participant": 160,
+    "test_tax": "0.8",
+    "baseline_epsilon": 1.0,
+    "extension_epsilon": 1.0,
+    "extension_rho": 0.25,
+    "training_baseline_ll": -108.76261657814287,
+    "training_extension_ll": -101.19948836175202
+  },
+  {
+    "participant": 161,
+    "test_tax": "0.4",
+    "baseline_epsilon": 0.4,
+    "extension_epsilon": 0.4,
+    "extension_rho": 0.9,
+    "training_baseline_ll": -78.45644864034965,
+    "training_extension_ll": -15.49809969100514
+  },
+  {
+    "participant": 161,
+    "test_tax": "0.8",
+    "baseline_epsilon": 0.1,
+    "extension_epsilon": 0.1,
+    "extension_rho": 0.5,
+    "training_baseline_ll": -21.479542086737027,
+    "training_extension_ll": -15.559812141395296
+  }
+]

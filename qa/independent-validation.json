@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "source_rows": 32200,
+  "predictions": 31878,
+  "probability_values": 478170,
+  "exhaustively_reselected_fits": 322,
+  "freeze_unchanged": true,
+  "bootstrap_independently_recomputed": false
+}

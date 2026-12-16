@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "resamples": 10000,
+  "seed": 20261216,
+  "independent_index_sampling_and_fsum": true,
+  "ci95": [
+    67.72376766354071,
+    91.98799106286098
+  ],
+  "first_results_unchanged": true
+}

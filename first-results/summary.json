@@ -1,0 +1,21 @@
+{
+  "participants": 161,
+  "conditions": 322,
+  "scored_trials": 31878,
+  "models_total_ll": {
+    "sample": -32714.725934905895,
+    "sample_repeat": -19870.46970192121,
+    "uniform": -35021.56253816194,
+    "repeat95": -26596.53754259108,
+    "choice_frequency": -20602.733366855347
+  },
+  "primary_mean_participant_delta": 79.7779890247496,
+  "primary_ci95": [
+    67.72376766354071,
+    91.98799106286098
+  ],
+  "wins": 127,
+  "ties": 11,
+  "losses": 23,
+  "scope": "Exact k=1 only; conditional predictions; not full paper reproduction or cognitive mechanism evidence."
+}
