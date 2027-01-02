@@ -31,3 +31,10 @@
   align-items: center;
   min-height: 44px;
 }
+
+@media (pointer: coarse) {
+  #trial,
+  #rho {
+    min-block-size: 32px;
+  }
+}
