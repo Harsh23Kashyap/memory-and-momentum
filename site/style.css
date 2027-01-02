@@ -19,3 +19,15 @@
 @media (max-width: 600px) {
   #rho { min-height: 32px; }
 }
+
+.opening-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2px 16px;
+}
+.opening-actions .loss-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}

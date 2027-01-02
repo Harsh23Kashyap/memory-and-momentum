@@ -24,5 +24,8 @@ replayObserver.disconnect();replayObserver.observe($('replay'));
 }
 bindControls();
 document.addEventListener('study:restore',()=>{stop();bindControls();if(study){population();refill();}});
-async function load(){try{const response=await fetch('study.json');if(!response.ok)throw Error(`HTTP ${response.status}`);study=await response.json();population();const names={sample:'Sampling (fixed k=1)',sample_repeat:'Sampling + repetition',uniform:'Uniform thirds',repeat95:'Fixed 95% repetition',choice_frequency:'Empirical choice frequency'};const body=$('model-table');body.replaceChildren();for(const [key,value]of Object.entries(study.summary.models_total_ll)){const tr=document.createElement('tr'),th=document.createElement('th'),td=document.createElement('td');th.scope='row';th.textContent=names[key];td.textContent=value.toFixed(2);tr.append(th,td);body.append(tr);}refill();}catch(e){$('load-state').textContent=`Saved study unavailable (${e.message}).`;$('retry').hidden=false;}}
+async function load(){try{const response=await fetch('study.json');if(!response.ok)throw Error(`HTTP ${response.status}`);study=await response.json();population();const names={sample:'Sampling (fixed k=1)',sample_repeat:'Sampling + repetition',uniform:'Uniform thirds',repeat95:'Fixed 95% repetition',choice_frequency:'Empirical choice frequency'};const body=$('model-table');body.replaceChildren();for(const [key,value]of Object.entries(study.summary.models_total_ll)){const tr=document.createElement('tr'),th=document.createElement('th'),td=document.createElement('td');th.scope='row';th.textContent=names[key];td.textContent=value.toFixed(2);tr.append(th,td);body.append(tr);}
+const outcome = new URLSearchParams(location.search).get('outcome');
+if (outcome === 'loss') $('filter').value = outcome;
+refill();}catch(e){$('load-state').textContent=`Saved study unavailable (${e.message}).`;$('retry').hidden=false;}}
 load();
